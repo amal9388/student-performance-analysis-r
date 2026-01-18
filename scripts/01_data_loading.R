@@ -1,0 +1,5 @@
+getwd()
+students <- read.csv("data/StudentsPerformance.csv")
+head(students)
+str(students)
+dim(students)
